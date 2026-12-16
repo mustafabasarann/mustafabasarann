@@ -25,6 +25,7 @@ Contact   : mustafabasaran329@gmail.com · linkedin.com/in/mustafa-başaran-827b
 | **KIRAY2026** | Autonomous Air Defense System (TEKNOFEST) | Python, PySide6, YOLO, BoT-SORT, TensorRT, PID, Teensy/Arduino | [`mustafabasarann/KIRAY2026`](https://github.com/mustafabasarann/KIRAY2026) |
 | **MoneyFast** | Multi-Agent Personal Financial Advisor | FastAPI, PostgreSQL, React, TypeScript, LangGraph, RAG, MCP, Docker | [`InterFive-SW/MoneyFast`](https://github.com/InterFive-SW/MoneyFast) |
 | **AgroAI Robot** | Offline On-Device VLM Agricultural Robot | Python, Quantized VLM, Raspberry Pi 4 (0% Cloud) | [`AgroAI-Systems/agroai-vlm-based-autonomous-robot`](https://github.com/AgroAI-Systems/agroai-vlm-based-autonomous-robot) |
+| **SteelPipe Capstone** | Leakage-Free Steel Strength ML Predictor | Python, XGBoost, LightGBM, IsolationForest, Streamlit, Pytest | [`mustafabasarann/steelpipe-capstone`](https://github.com/mustafabasarann/steelpipe-capstone) |
 | **RecipeLang** | Custom Domain-Specific Language & Type Checker | Python, Lexer, Recursive-Descent Parser, AST, Interpreter | [`gtu-cse/cse341`](https://github.com/mustafabasarann/gtu-cse/tree/master/cse341) |
 | **Stock Exchange** | Single-Threaded `select()` TCP+UDP Simulator | C11, POSIX Sockets, 512B Framing, Shared Memory IPC | [`gtu-cse/cse344`](https://github.com/mustafabasarann/gtu-cse/tree/master/cse344) |
 | **NLPTRIO** | Turkish Euphemism Detection (`BERTurk`) | Python, HuggingFace Transformers, PET-Grouped 5-Fold CV | [`sametalkan7/NLPTRIO`](https://github.com/sametalkan7/NLPTRIO) |
