@@ -28,7 +28,7 @@ Contact   : mustafabasaran329@gmail.com · linkedin.com/in/mustafa-başaran-827b
 | **SteelPipe Capstone** | Leakage-Free Steel Strength ML Predictor | Python, XGBoost, LightGBM, IsolationForest, Streamlit, Pytest | [`mustafabasarann/steelpipe-capstone`](https://github.com/mustafabasarann/steelpipe-capstone) |
 | **RecipeLang** | Custom Domain-Specific Language & Type Checker | Python, Lexer, Recursive-Descent Parser, AST, Interpreter | [`gtu-cse/cse341`](https://github.com/mustafabasarann/gtu-cse/tree/master/cse341) |
 | **Stock Exchange** | Single-Threaded `select()` TCP+UDP Simulator | C11, POSIX Sockets, 512B Framing, Shared Memory IPC | [`gtu-cse/cse344`](https://github.com/mustafabasarann/gtu-cse/tree/master/cse344) |
-| **NLPTRIO** | Turkish Euphemism Detection (`BERTurk`) | Python, HuggingFace Transformers, PET-Grouped 5-Fold CV | [`sametalkan7/NLPTRIO`](https://github.com/sametalkan7/NLPTRIO) |
+| **NLPTRIO** | Turkish Euphemism Detection (`BERTurk`) | Python, HuggingFace Transformers, PET-Grouped 5-Fold CV | [`mustafabasarann/NLPTRIO`](https://github.com/mustafabasarann/NLPTRIO) |
 | **GTU CSE Archive** | University Coursework (`C`, `C++`, `Java`, `MIPS`, `Py`) | C, C++, Java, Python, Assembly | [`mustafabasarann/gtu-cse`](https://github.com/mustafabasarann/gtu-cse) |
 | **Codeforces** | Competitive Programming Solutions | C | [`mustafabasarann/codeforces-solutions`](https://github.com/mustafabasarann/codeforces-solutions) |
 
