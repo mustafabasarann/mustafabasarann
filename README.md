@@ -12,6 +12,7 @@ mustafa@gtu-cse
 OS        : Gebze Technical University — Computer Engineering (4th Year, GPA 2.88/4.0)
 Focus     : Multi-Agent AI Systems | Computer Vision | Embedded Control | C/Linux Systems
 Portfolio : https://mustafabasarann.github.io
+Resume    : https://mustafabasarann.github.io/cv/Mustafa_Basaran_CV_EN.pdf (EN) | Mustafa_Basaran_CV_TR.pdf (TR)
 Languages : Turkish (Native) · English (YÖKDİL 80/100)
 Contact   : mustafabasaran329@gmail.com · linkedin.com/in/mustafa-başaran-827b0117b
 ```
@@ -52,4 +53,4 @@ Contact   : mustafabasaran329@gmail.com · linkedin.com/in/mustafa-başaran-827b
 
 ---
 
-> Explore the interactive CRT terminal portfolio: **[https://mustafabasarann.github.io](https://mustafabasarann.github.io)**
+> Explore the interactive CRT terminal portfolio: **[https://mustafabasarann.github.io](https://mustafabasarann.github.io)** · Resume PDF: **[English](https://mustafabasarann.github.io/cv/Mustafa_Basaran_CV_EN.pdf)** / **[Türkçe](https://mustafabasarann.github.io/cv/Mustafa_Basaran_CV_TR.pdf)**
